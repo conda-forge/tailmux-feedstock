@@ -19,7 +19,7 @@ source:
     file_name: LICENSE-golang-freetype-ftl.txt
 
 build:
-  number: 0
+  number: 1
   script:
     env:
       CGO_ENABLED: "0"
