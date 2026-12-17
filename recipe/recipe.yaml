@@ -1,5 +1,5 @@
 context:
-  version: "2.1.0"
+  version: "2.1.2"
 
 package:
   name: tailmux
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/GrowlyX/tailmux/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 633018a849f862809bf95616b30efccaebbe2b8369003e488eb5d9c569d65d71
+    sha256: 8b16941f31e24885570c6b0975bc555f38fdb9cc9026417f15b3e2efe74710f7
     target_directory: src
   # github.com/golang/freetype (Linux-only dependency) is dual-licensed FTL / GPL-2.0-or-later,
   # which go-licenses cannot classify, so its license files are packaged manually.
